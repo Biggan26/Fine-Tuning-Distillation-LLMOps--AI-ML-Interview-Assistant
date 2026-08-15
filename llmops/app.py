@@ -35,7 +35,7 @@ MAX_SEQ_LENGTH = int(os.environ.get("MAX_SEQ_LENGTH", "1024"))
 MAX_NEW_TOKENS = int(os.environ.get("MAX_NEW_TOKENS", "150"))
 LOAD_IN_4BIT = os.environ.get("LOAD_IN_4BIT", "true").lower() == "true"
 
-app = FastAPI(title="Sweet Layers Bakery — Cake Assistant API", version="1.0.0")
+app = FastAPI(title=" AI/ML Learning & Interview Assistant API", version="1.0.0")
 
 _model = None
 _tokenizer = None
